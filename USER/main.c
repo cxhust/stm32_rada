@@ -687,7 +687,7 @@ int main(void)
 ////		
 //	 }
 
-  for(i=0;i<3;i++)
+  for(i=0;i<3;i++)//写载波模块接收地址3次
 	{
 		     time =0;
 				 RS485_Send_Data(zb_id.cmd_addr_set,22); //将接收到的数据发送出去

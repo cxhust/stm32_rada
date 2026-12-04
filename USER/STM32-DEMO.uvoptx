@@ -158,7 +158,7 @@
           <Type>0</Type>
           <LineNumber>89</LineNumber>
           <EnabledFlag>1</EnabledFlag>
-          <Address>134222574</Address>
+          <Address>134222590</Address>
           <ByteObject>0</ByteObject>
           <HtxType>0</HtxType>
           <ManyObjects>0</ManyObjects>
@@ -168,22 +168,6 @@
           <Filename>D:\2019MAT\2026ZB\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯 -sensor\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯\USER\uart_str2.c</Filename>
           <ExecCommand></ExecCommand>
           <Expression>\\STM32_DEMO\uart_str2.c\89</Expression>
-        </Bp>
-        <Bp>
-          <Number>1</Number>
-          <Type>0</Type>
-          <LineNumber>720</LineNumber>
-          <EnabledFlag>1</EnabledFlag>
-          <Address>134219842</Address>
-          <ByteObject>0</ByteObject>
-          <HtxType>0</HtxType>
-          <ManyObjects>0</ManyObjects>
-          <SizeOfObject>0</SizeOfObject>
-          <BreakByAccess>0</BreakByAccess>
-          <BreakIfRCount>1</BreakIfRCount>
-          <Filename>D:\2019MAT\2026ZB\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯 -sensor\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯\USER\main.c</Filename>
-          <ExecCommand></ExecCommand>
-          <Expression>\\STM32_DEMO\main.c\720</Expression>
         </Bp>
       </Breakpoint>
       <WatchWindow1>
