@@ -119,6 +119,10 @@
       <TargetDriverDllRegistry>
         <SetRegEntry>
           <Number>0</Number>
+          <Key>DLGUARM</Key>
+        </SetRegEntry>
+        <SetRegEntry>
+          <Number>0</Number>
           <Key>ST-LINKIII-KEIL_SWO</Key>
           <Name>-U36FF6A064D4D323820421243 -I0 -O78 -S1 -C0 -A0 -N00("ARM CoreSight SW-DP") -D00(1BA01477) -L00(0) -TO18 -TC10000000 -TP21 -TDS8004 -TDT0 -TDC1F -TIEFFFFFFFF -TIP8 -FO15 -FD20000000 -FC1000 -FN1 -FF0STM32F10x_128.FLM -FS08000000 -FL020000 -FP0($$Device:STM32F103C8$Flash\STM32F10x_128.FLM)</Name>
         </SetRegEntry>
@@ -154,7 +158,7 @@
           <Type>0</Type>
           <LineNumber>89</LineNumber>
           <EnabledFlag>1</EnabledFlag>
-          <Address>134222522</Address>
+          <Address>134222574</Address>
           <ByteObject>0</ByteObject>
           <HtxType>0</HtxType>
           <ManyObjects>0</ManyObjects>
@@ -164,6 +168,22 @@
           <Filename>D:\2019MAT\2026ZB\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯 -sensor\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯\USER\uart_str2.c</Filename>
           <ExecCommand></ExecCommand>
           <Expression>\\STM32_DEMO\uart_str2.c\89</Expression>
+        </Bp>
+        <Bp>
+          <Number>1</Number>
+          <Type>0</Type>
+          <LineNumber>720</LineNumber>
+          <EnabledFlag>1</EnabledFlag>
+          <Address>134219842</Address>
+          <ByteObject>0</ByteObject>
+          <HtxType>0</HtxType>
+          <ManyObjects>0</ManyObjects>
+          <SizeOfObject>0</SizeOfObject>
+          <BreakByAccess>0</BreakByAccess>
+          <BreakIfRCount>1</BreakIfRCount>
+          <Filename>D:\2019MAT\2026ZB\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯 -sensor\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯\USER\main.c</Filename>
+          <ExecCommand></ExecCommand>
+          <Expression>\\STM32_DEMO\main.c\720</Expression>
         </Bp>
       </Breakpoint>
       <WatchWindow1>

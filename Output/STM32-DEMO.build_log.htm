@@ -27,7 +27,28 @@ Project File Date:  10/19/2026
 <h2>Output:</h2>
 *** Using Compiler 'V5.06 update 6 (build 750)', folder: 'd:\Keil_v5\ARM\ARMCC\Bin'
 Build Project 'STM32-DEMO' - Target 'USART1-DEMO'
-"..\Output\STM32-DEMO.axf" - 0 Error(s), 0 Warning(s).
+compiling main.c...
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\uart_str.h(35): warning:  #1-D: last line of file ends without a newline
+  #endif
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\decode.h(4): warning:  #47-D: incompatible redefinition of macro "ON"  (declared at line 10 of "led.h")
+  #define ON    0xff
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\decode.h(5): warning:  #47-D: incompatible redefinition of macro "OFF"  (declared at line 11 of "led.h")
+  #define OFF   0x00
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\decode.h(17): warning:  #1-D: last line of file ends without a newline
+  #endif
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\main.c(95): warning:  #177-D: variable "i"  was declared but never referenced
+  	unsigned char i;
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\main.c(398): warning:  #177-D: label "defalut"  was declared but never referenced
+  			defalut:	state=0;break;						
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\main.c(693): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "unsigned char *"
+  				 RS485_Send_Data(zb_id.cmd_addr_set,22); //将接收到的数据发送出去
+D:\2019MAT\2026ZB\测试例程-RS485通讯测试 -sensor\测试例程-RS485通讯测试\USER\main.c(712): warning:  #167-D: argument of type "volatile unsigned char *" is incompatible with parameter of type "unsigned char *"
+  			RS485_Send_Data(RS485_buff,RS485_rec_counter); //将接收到的数据发送出去
+main.c: 8 warnings, 0 errors
+linking...
+Program Size: Code=13356 RO-data=336 RW-data=144 ZI-data=1472  
+FromELF: creating hex file...
+"..\Output\STM32-DEMO.axf" - 0 Error(s), 8 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -41,7 +62,7 @@ Package Vendor: Keil
   d:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include
 
 <h2>Collection of Component Files used:</h2>
-Build Time Elapsed:  00:00:00
+Build Time Elapsed:  00:00:01
 </pre>
 </body>
 </html>

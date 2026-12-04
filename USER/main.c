@@ -686,6 +686,17 @@ int main(void)
 ////     }    
 ////		
 //	 }
+
+  for(i=0;i<3;i++)
+	{
+		     time =0;
+				 RS485_Send_Data(zb_id.cmd_addr_set,22); //将接收到的数据发送出去
+				 while(time<100);
+				 time=0;
+				 RS485_Send_Data("AT+RESET\r\n",10); //将接收到的数据发送出去
+				 while(time<100);
+				 time=0;
+	 }
   while (1)
   {	 
 //		if(flag_20s==TRUE)
@@ -741,7 +752,13 @@ int main(void)
 			 if(cnt_id>10)
 			 {
 				  cnt_id=0;
-				  RS485_Send_Data(zb_id.cmd_addr_read,10); //将接收到的数据发送出去
+				 // RS485_Send_Data(zb_id.cmd_addr_read,10); //将接收到的数据发送出去
+//				 RS485_Send_Data(zb_id.cmd_addr_set,22); //将接收到的数据发送出去
+//				 while(time<100);
+//				 time=0;
+//				 RS485_Send_Data("AT+RESET\r\n",10); //将接收到的数据发送出去
+//				 while(time<100);
+//				 time=0;
 				  can_tx3(sys_data.group_id,sys_data.sensor_id,0);
 			  }
      }    

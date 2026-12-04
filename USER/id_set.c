@@ -18,7 +18,7 @@ void id_set_init(struct ID_SET *p)
 	//memset(p->cmd_zb_reset, 0, sizeof(p->cmd_zb_reset));
 	//p->cmd_addr_read="ok";
 	sprintf(p->cmd_addr_read,"AT+ADDR?\r\n");
-	
+	sprintf(p->cmd_addr_set,"AT+ADDR=001000000000\r\n");
 	
  }
 void id_set_read(struct ID_SET *p)
