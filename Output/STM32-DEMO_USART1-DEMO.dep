@@ -1,6 +1,6 @@
 Dependencies for Project 'STM32-DEMO', Target 'USART1-DEMO': (DO NOT MODIFY !)
 F (..\CMSIS\startup\startup_stm32f10x_hd.s)(0x5618BF2C)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_USART1-DEMO-Id:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-Id:\Keil_v5\ARM\CMSIS\Include-Id:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1--pd "__UVISION_VERSION SETA 525" --pd "STM32F10X_MD SETA 1"--list ..\listing\startup_stm32f10x_hd.lst --xref -o ..\output\startup_stm32f10x_hd.o --depend ..\output\startup_stm32f10x_hd.d)
-F (.\main.c)(0x6B13F32A)(-c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork -I ..\CMSIS -I ..\FWlib\inc -I ..\USER-I.\RTE\_USART1-DEMO-Id:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-Id:\Keil_v5\ARM\CMSIS\Include-Id:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1-D__UVISION_VERSION="525" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o ..\output\main.o --omf_browse ..\output\main.crf --depend ..\output\main.d)
+F (.\main.c)(0x6B13FB2D)(-c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork -I ..\CMSIS -I ..\FWlib\inc -I ..\USER-I.\RTE\_USART1-DEMO-Id:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include-Id:\Keil_v5\ARM\CMSIS\Include-Id:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1-D__UVISION_VERSION="525" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o ..\output\main.o --omf_browse ..\output\main.crf --depend ..\output\main.d)
 I (..\CMSIS\stm32f10x.h)(0x5618BF2C)
 I (..\CMSIS\core_cm3.h)(0x5618BF2C)
 I (d:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599ECD2E)

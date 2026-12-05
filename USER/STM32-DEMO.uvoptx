@@ -156,9 +156,9 @@
         <Bp>
           <Number>0</Number>
           <Type>0</Type>
-          <LineNumber>648</LineNumber>
+          <LineNumber>704</LineNumber>
           <EnabledFlag>1</EnabledFlag>
-          <Address>134219738</Address>
+          <Address>134219846</Address>
           <ByteObject>0</ByteObject>
           <HtxType>0</HtxType>
           <ManyObjects>0</ManyObjects>
@@ -167,7 +167,7 @@
           <BreakIfRCount>1</BreakIfRCount>
           <Filename>D:\2019MAT\2026ZB\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯 -sensor\娴嬭瘯渚嬬▼-RS485閫氳娴嬭瘯\USER\main.c</Filename>
           <ExecCommand></ExecCommand>
-          <Expression>\\STM32_DEMO\main.c\648</Expression>
+          <Expression>\\STM32_DEMO\main.c\704</Expression>
         </Bp>
       </Breakpoint>
       <WatchWindow1>

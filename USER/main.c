@@ -697,7 +697,12 @@ int main(void)
 ////     }    
 ////		
 //	 }
-
+  	temp=~SW5_ReadRaw();
+		zb_id.cmd_addr_set[8]=temp/100+'0';
+		zb_id.cmd_addr_set[9]=temp/10%10+'0';
+		zb_id.cmd_addr_set[10]=temp%10+'0';
+		__nop();
+		
   for(i=0;i<3;i++)//写载波模块接收地址3次
 	{
 		     time =0;
