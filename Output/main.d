@@ -19,3 +19,4 @@
 ..\output\main.o: uart_str.h
 ..\output\main.o: decode.h
 ..\output\main.o: id_set.h
+..\output\main.o: group_id_read.h

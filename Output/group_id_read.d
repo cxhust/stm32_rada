@@ -1,0 +1,11 @@
+..\output\group_id_read.o: group_id_read.c
+..\output\group_id_read.o: ..\CMSIS\stm32f10x.h
+..\output\group_id_read.o: ..\CMSIS\core_cm3.h
+..\output\group_id_read.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\output\group_id_read.o: ..\CMSIS\system_stm32f10x.h
+..\output\group_id_read.o: ..\USER\stm32f10x_conf.h
+..\output\group_id_read.o: ..\FWlib\inc\stm32f10x_gpio.h
+..\output\group_id_read.o: ..\CMSIS\stm32f10x.h
+..\output\group_id_read.o: ..\FWlib\inc\stm32f10x_rcc.h
+..\output\group_id_read.o: ..\FWlib\inc\stm32f10x_usart.h
+..\output\group_id_read.o: ..\FWlib\inc\misc.h

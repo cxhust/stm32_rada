@@ -11,6 +11,7 @@
 "..\output\uart_str2.o"
 "..\output\decode.o"
 "..\output\id_set.o"
+"..\output\group_id_read.o"
 "..\output\stm32f10x_gpio.o"
 "..\output\stm32f10x_rcc.o"
 "..\output\stm32f10x_usart.o"

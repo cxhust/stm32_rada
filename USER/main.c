@@ -17,6 +17,8 @@
 #include "uart_str.h"
 #include "decode.h"
 #include "id_set.h"
+#include "group_id_read.h"
+
 
 
 SYS_DATA_TYPE  sys_data;
@@ -610,9 +612,11 @@ extern void can_boot(u8 Data1,u8 Data2,u8 Data3);
 		
 int cnt_id=0;
 struct ID_SET zb_id;
+		int i;     
+	unsigned char temp;
 int main(void)
 {  
-	int i;     
+	
   SystemInit();	//配置系统时钟为 72M 
 	NVIC_Configuration(); //中断优先级设置   
 	USART_Configuration(); //串口配置        
@@ -636,6 +640,13 @@ int main(void)
 	group_io_init();
 	
   sensor_id_io_init();
+	SW5_Init();
+//	while(1)
+//	{
+//		temp=~SW5_ReadRaw();
+//		for(i=0;i<100;i++);
+//		i++;
+//	 }
 	
 	for(i=0;i<3;i++)
 	{
@@ -704,6 +715,7 @@ int main(void)
 //			  flag_20s=FALSE;
 //		 	  main_can();
 //		 }
+		temp=~SW5_ReadRaw();
 	  buff_send_init_200();
 		
     if(RS485_REC_Flag == 1)//判断是否接收到了数据

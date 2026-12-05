@@ -461,6 +461,16 @@
               <FileType>5</FileType>
               <FilePath>.\id_set.h</FilePath>
             </File>
+            <File>
+              <FileName>group_id_read.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\group_id_read.c</FilePath>
+            </File>
+            <File>
+              <FileName>group_id_read.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\group_id_read.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
